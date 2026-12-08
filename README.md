@@ -2,6 +2,8 @@
 
 Site de currículo pessoal de **João Vitor Rangel de Godoy**, construído com Angular e Angular Material.
 
+🌐 **No ar em:** https://rangel-g.github.io/MyCurriculum-/
+
 Página única com sidebar de navegação e seções de sobre, experiência, formação, projetos, habilidades e contato. Todos os dados do currículo ficam em `src/app/curriculum.data.ts` — para atualizar o site, edite só esse arquivo.
 
 ## Stack
@@ -47,3 +49,15 @@ src/
 **João Vitor Rangel de Godoy** — estudante de Ciência da Computação na FAM e Assistente de Informática, de Americana, SP.
 
 - GitHub: [@Rangel-G](https://github.com/Rangel-G)
+
+## Publicação (GitHub Pages)
+
+O site é publicado a partir da pasta `docs/` da branch `main`
+(Settings → Pages → Deploy from a branch → `main` / `docs`).
+
+Para atualizar a versão publicada depois de mudar o conteúdo:
+
+```bash
+npx ng build --base-href /MyCurriculum-/ --output-path docs
+# mover o conteúdo de docs/browser/ para docs/, manter 404.html e .nojekyll
+```
