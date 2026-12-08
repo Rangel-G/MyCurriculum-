@@ -20,7 +20,7 @@ export interface Experiencia {
 export const CURRICULUM = {
   nome: 'João Vitor Rangel de Godoy',
   apelido: 'Rangel',
-  titulo: 'Assistente de Informática · Estudante de Ciência da Computação',
+  titulo: 'Assistente de Informática I · Estudante de Ciência da Computação',
   localizacao: 'Americana, SP — Brasil',
   // Foto hospedada externamente; trocar por arquivo local quando possível.
   foto: 'https://i.ibb.co/LJL2vNr/20240824-082752-2.jpg',
@@ -31,9 +31,9 @@ export const CURRICULUM = {
   ],
   experiencia: [
     {
-      cargo: 'Assistente de Informática',
+      cargo: 'Assistente de Informática I',
       empresa: 'Supermercados Crema',
-      periodo: 'Atual',
+      periodo: 'jan/2025 — atual',
       atividades: [
         'Suporte técnico e manutenção de hardware',
         'Infraestrutura de rede, Windows Server e VMware',
@@ -47,7 +47,7 @@ export const CURRICULUM = {
     {
       curso: 'Ciência da Computação',
       instituicao: 'Faculdade de Americana (FAM)',
-      periodo: 'Em andamento',
+      periodo: 'jun/2024 — previsão de conclusão: meio de 2028',
       detalhes:
         'Projetos acadêmicos em Interação Humano-Computador e Sistemas Distribuídos.',
     },
