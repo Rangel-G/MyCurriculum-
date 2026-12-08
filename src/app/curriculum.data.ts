@@ -26,7 +26,7 @@ export const CURRICULUM = {
   foto: 'https://i.ibb.co/LJL2vNr/20240824-082752-2.jpg',
   sobre: [
     'Estudante de Ciência da Computação na Faculdade de Americana (FAM) e Assistente de Informática no Supermercados Crema, onde atuo com suporte técnico, infraestrutura de rede, Windows Server, VMware, rotinas de backup e CFTV.',
-    'No dia a dia também trabalho com o ERP Consinco/TOTVS, escrevendo e otimizando consultas Oracle SQL para classificação fiscal, relatórios e conferência de dados de fornecedores.',
+    'Tenho experiência com banco de dados Oracle, escrevendo e otimizando consultas SQL para classificação fiscal, relatórios e conferência de dados de fornecedores.',
     'Fora do trabalho, construo projetos pessoais que juntam software e eletrônica automotiva: telemetria veicular via OBD-II, assistente de voz e o desenvolvimento do meu Ford Ka 2009.',
   ],
   experiencia: [
@@ -38,7 +38,7 @@ export const CURRICULUM = {
         'Suporte técnico e manutenção de hardware',
         'Infraestrutura de rede, Windows Server e VMware',
         'Rotinas de backup e sistema de CFTV',
-        'ERP Consinco/TOTVS: consultas e otimização em Oracle SQL (classificação fiscal, relatórios e dados de fornecedores)',
+        'Banco de dados Oracle: consultas e otimização em SQL (classificação fiscal, relatórios e dados de fornecedores)',
         'Diagnóstico de problemas de rede Windows (SMB, proxy e credenciais)',
       ],
     },
