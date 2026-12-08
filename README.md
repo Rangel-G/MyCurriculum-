@@ -1,59 +1,49 @@
-# Curriculum
+# MyCurriculum-
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.1.
+Site de currículo pessoal de **João Vitor Rangel de Godoy**, construído com Angular e Angular Material.
 
-## Development server
+> Projeto em construção: a estrutura inicial (sidebar com foto e navegação) já está no ar; as seções de conteúdo do currículo — sobre, experiência, formação, projetos e contato — são a próxima etapa.
 
-To start a local development server, run:
+## Stack
 
-```bash
-ng serve
-```
+- [Angular](https://angular.dev/) + [Angular Material](https://material.angular.io/)
+- TypeScript
+- RxJS
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Como rodar localmente
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Pré-requisitos: Node.js LTS e npm.
 
 ```bash
-ng generate component component-name
+git clone https://github.com/Rangel-G/MyCurriculum-.git
+cd MyCurriculum-
+npm install
+npm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Depois abra `http://localhost:4200/` no navegador. A aplicação recarrega automaticamente ao salvar alterações nos arquivos-fonte.
 
-```bash
-ng generate --help
+## Scripts
+
+| Comando | Descrição |
+| --- | --- |
+| `npm start` | Servidor de desenvolvimento em `http://localhost:4200/` |
+| `npm run build` | Build de produção em `dist/curriculum/` |
+| `npm run watch` | Build de desenvolvimento contínuo |
+| `npm test` | Testes unitários com Karma/Jasmine |
+
+## Estrutura
+
+```text
+src/
+├── app/          # Componente raiz, rotas e configuração
+├── sidebar/      # Sidebar com foto e navegação
+├── index.html    # Página base (fontes Roboto e Material Icons)
+└── styles.scss   # Estilos globais e tema do Material
 ```
 
-## Building
+## Autor
 
-To build the project run:
+**João Vitor Rangel de Godoy** — estudante de Ciência da Computação na FAM e Assistente de Informática, de Americana, SP.
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- GitHub: [@Rangel-G](https://github.com/Rangel-G)
