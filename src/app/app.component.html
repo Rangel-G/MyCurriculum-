@@ -1,5 +1,104 @@
-<body>
-  <app-sidebar></app-sidebar>
-</body>
+<app-sidebar></app-sidebar>
 
-<router-outlet />
+<main class="main">
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    @for (paragrafo of curriculum.sobre; track paragrafo) {
+      <p>{{ paragrafo }}</p>
+    }
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiência</h2>
+    @for (item of curriculum.experiencia; track item.empresa) {
+      <mat-card>
+        <mat-card-header>
+          <mat-card-title>{{ item.cargo }}</mat-card-title>
+          <mat-card-subtitle>{{ item.empresa }} · {{ item.periodo }}</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+          <ul>
+            @for (atividade of item.atividades; track atividade) {
+              <li>{{ atividade }}</li>
+            }
+          </ul>
+        </mat-card-content>
+      </mat-card>
+    }
+  </section>
+
+  <section id="formacao">
+    <h2>Formação</h2>
+    @for (item of curriculum.formacao; track item.curso) {
+      <mat-card>
+        <mat-card-header>
+          <mat-card-title>{{ item.curso }}</mat-card-title>
+          <mat-card-subtitle>{{ item.instituicao }} · {{ item.periodo }}</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+          <p>{{ item.detalhes }}</p>
+        </mat-card-content>
+      </mat-card>
+    }
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projetos">
+      @for (projeto of curriculum.projetos; track projeto.nome) {
+        <mat-card>
+          <mat-card-header>
+            <mat-card-title>{{ projeto.nome }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <p>{{ projeto.descricao }}</p>
+            <mat-chip-set>
+              @for (tecnologia of projeto.tecnologias; track tecnologia) {
+                <mat-chip>{{ tecnologia }}</mat-chip>
+              }
+            </mat-chip-set>
+          </mat-card-content>
+          @if (projeto.link) {
+            <mat-card-actions>
+              <a mat-button [href]="projeto.link" target="_blank" rel="noopener">
+                Ver no GitHub
+              </a>
+            </mat-card-actions>
+          }
+        </mat-card>
+      }
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <mat-chip-set>
+      @for (habilidade of curriculum.habilidades; track habilidade) {
+        <mat-chip>{{ habilidade }}</mat-chip>
+      }
+    </mat-chip-set>
+    <h3>Idiomas</h3>
+    <mat-chip-set>
+      @for (idioma of curriculum.idiomas; track idioma) {
+        <mat-chip>{{ idioma }}</mat-chip>
+      }
+    </mat-chip-set>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <ul class="contato">
+      @for (item of curriculum.contato; track item.rotulo) {
+        <li>
+          <strong>{{ item.rotulo }}:</strong>
+          <a [href]="item.link" target="_blank" rel="noopener">{{ item.valor }}</a>
+        </li>
+      }
+      <li><strong>Localização:</strong> {{ curriculum.localizacao }}</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>{{ curriculum.nome }} · {{ curriculum.localizacao }}</p>
+  </footer>
+</main>

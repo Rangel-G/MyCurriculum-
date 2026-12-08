@@ -1,12 +1,17 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { MatButtonModule } from '@angular/material/button';
+import { MatCardModule } from '@angular/material/card';
+import { MatChipsModule } from '@angular/material/chips';
+import { CURRICULUM } from './curriculum.data';
 import { SidebarComponent } from "../sidebar/sidebar.component";
 
 @Component({
   selector: 'app-root',
   imports: [
-    RouterOutlet,
-    SidebarComponent
+    SidebarComponent,
+    MatButtonModule,
+    MatCardModule,
+    MatChipsModule
   ],
   templateUrl: './app.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
@@ -14,5 +19,5 @@ import { SidebarComponent } from "../sidebar/sidebar.component";
 })
 
 export class AppComponent {
-  title = 'My curriculum';
+  protected readonly curriculum = CURRICULUM;
 }

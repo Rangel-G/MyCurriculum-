@@ -14,16 +14,14 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'curriculum' title`, () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app.title).toEqual('curriculum');
-  });
-
-  it('should render title', () => {
+  it('should render the owner name and sections', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, curriculum');
+    expect(compiled.querySelector('h1')?.textContent).toContain(
+      'João Vitor Rangel de Godoy'
+    );
+    expect(compiled.querySelector('#experiencia')).toBeTruthy();
+    expect(compiled.querySelector('#projetos')).toBeTruthy();
   });
 });

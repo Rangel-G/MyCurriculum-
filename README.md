@@ -2,7 +2,7 @@
 
 Site de currículo pessoal de **João Vitor Rangel de Godoy**, construído com Angular e Angular Material.
 
-> Projeto em construção: a estrutura inicial (sidebar com foto e navegação) já está no ar; as seções de conteúdo do currículo — sobre, experiência, formação, projetos e contato — são a próxima etapa.
+Página única com sidebar de navegação e seções de sobre, experiência, formação, projetos, habilidades e contato. Todos os dados do currículo ficam em `src/app/curriculum.data.ts` — para atualizar o site, edite só esse arquivo.
 
 ## Stack
 
@@ -36,7 +36,7 @@ Depois abra `http://localhost:4200/` no navegador. A aplicação recarrega autom
 
 ```text
 src/
-├── app/          # Componente raiz, rotas e configuração
+├── app/          # Componente raiz, rotas, configuração e dados do currículo
 ├── sidebar/      # Sidebar com foto e navegação
 ├── index.html    # Página base (fontes Roboto e Material Icons)
 └── styles.scss   # Estilos globais e tema do Material
