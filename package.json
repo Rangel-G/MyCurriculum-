@@ -37,5 +37,11 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "terser": "5.51.3",
+    "socket.io-adapter": {
+      "ws": "8.21.0"
+    }
   }
 }
